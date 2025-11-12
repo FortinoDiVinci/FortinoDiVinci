@@ -1,4 +1,27 @@
-## Hi there 👋
+# Vincent Fortineau
+
+R&D Engineer | Robotics & Control | Industrial Automation & Microfluidics
+
+I work at [Astraveus](https://astraveus.com), where I apply control theory and robotics to automate cell and gene therapy production.
+
+## 🔧 Technical Focus
+- Model-based flow control for microfluidics
+- Pneumatic–liquid system modeling and estimation
+- Industrial robot automation and process control
+- Data acquisition and real-time filtering
+
+## 🧠 Background
+PhD in Robotics and Control – Université Paris-Saclay - L2S - CentraleSupélec
+Postdoc in Robotics - INRIA - AUCTUS
+Now transitioning from research to industrialization and automation of biotherapy manufacturing.
+
+<!-- ## 📂 Selected Repositories
+- [microflow-control-model](#) – Pneumatic–liquid flow simulation and control
+- [industrial-automation-tools](#) – Utilities for robotization and automation
+- [signal-filtering-online](#) – Real-time filtering for irregular sampling -->
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/vincent-fortineau/) • [Email](mailto:v.fortineau@astraveus.com)
 
 <!--
 **FortinoDiVinci/FortinoDiVinci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
