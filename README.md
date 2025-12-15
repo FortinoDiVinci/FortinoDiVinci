@@ -11,9 +11,10 @@ I work at [Astraveus](https://astraveus.com), where I apply control theory and r
 - Data acquisition and real-time filtering
 
 ## 🧠 Background
-PhD in Robotics and Control – Université Paris-Saclay - L2S - CentraleSupélec
-Postdoc in Robotics - INRIA - AUCTUS
-Now transitioning from research to industrialization and automation of biotherapy manufacturing.
+- [2017-2018]: R&D Engineer in mechatronics - ALPhANOV
+- [2019-2022]: PhD in Robotics and Control – Université Paris-Saclay - L2S - CentraleSupélec
+- [2022-2023]: Postdoc in Robotics - INRIA - AUCTUS
+- [2023-now]: Now transitioning from research to industrialization and automation of biotherapy manufacturing - Astraveus.
 
 <!-- ## 📂 Selected Repositories
 - [microflow-control-model](#) – Pneumatic–liquid flow simulation and control
